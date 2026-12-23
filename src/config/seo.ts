@@ -42,7 +42,7 @@ export const seoConfig = {
   hasProductionDomain: Boolean(configuredSiteUrl),
   title: "Vape Shop Chennai | #1 Authentic Vapes & 30-Min Delivery",
   description:
-    "Vape Shop Chennai — #1 store for 100% authentic disposable vapes, pod kits & nic salts with discreet 30–60 min same-day delivery across Chennai.",
+    "Vape Shop Chennai — #1 authentic store for Elf Bar, Lost Mary & Caliburn. ✓ QR-Verified ✓ Discreet Pack ✓ 30–60 Min Chennai Delivery.",
   primaryKeyword: "Vape Shop Chennai",
   secondaryKeywords: [
     "vape shop chennai",

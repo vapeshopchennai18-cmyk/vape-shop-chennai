@@ -36,11 +36,13 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: `${seoConfig.siteUrl}/products`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: pageTitle }],
   },
   twitter: {
     card: "summary_large_image",
     title: pageTitle,
     description: pageDescription,
+    images: ["/opengraph-image"],
   },
 };
 
@@ -128,8 +130,15 @@ export default function ProductsIndexPage() {
             </h1>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
               Every device, pod kit, replacement cartridge, and imported nicotine
-              salt in our Chennai inventory ships factory-sealed with official
-              hologram verification and 30–60 minute discreet local delivery.
+              salt in our{" "}
+              <Link
+                href="/"
+                className="font-semibold text-[#9a7808] hover:underline"
+              >
+                {seoConfig.brandName}
+              </Link>{" "}
+              inventory ships factory-sealed with official hologram
+              verification and 30–60 minute discreet local delivery.
             </p>
           </div>
 
@@ -177,7 +186,7 @@ export default function ProductsIndexPage() {
                     )}
                     <Image
                       src={item.image}
-                      alt={item.name}
+                      alt={`${item.name} — Vape Shop Chennai (${item.brand})`}
                       fill
                       priority={idx < 4}
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"

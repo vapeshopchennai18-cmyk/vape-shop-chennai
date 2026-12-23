@@ -338,6 +338,61 @@ export const CHENNAI_LOCALITIES: ChennaiLocality[] = [
     areaContext:
       "Easy rider connectivity via Nelson Manickam Road, Gill Nagar, Mehta Nagar, and Choolaimedu High Road near Nungambakkam station.",
   },
+  {
+    slug: "west-mambalam",
+    name: "West Mambalam",
+    zone: "Central Chennai",
+    eta: "25–35 Minutes",
+    pincodes: ["600033"],
+    landmarks: "Arya Gowda Road, Lake View Road, Mambalam Station",
+    hubSlug: "t-nagar",
+    areaContext:
+      "Direct central rider access covering Arya Gowda Road, Lake View Road, Brindavan Street, and West Mambalam residential lanes near Ashok Nagar.",
+  },
+  {
+    slug: "purasawalkam",
+    name: "Purasawalkam",
+    zone: "Central Chennai",
+    eta: "30–40 Minutes",
+    pincodes: ["600007"],
+    landmarks: "Purasawalkam High Road, Kellys Corner, Doveton",
+    hubSlug: "nungambakkam",
+    areaContext:
+      "Fast same-day dispatch across Purasawalkam High Road, Tana Street, Kellys Corner, and residential blocks near Kilpauk and Egmore.",
+  },
+  {
+    slug: "vepery",
+    name: "Vepery",
+    zone: "Central Chennai",
+    eta: "25–40 Minutes",
+    pincodes: ["600007"],
+    landmarks: "EVK Sampath Salai, Periyar EVR High Road, Ripon Area",
+    hubSlug: "nungambakkam",
+    areaContext:
+      "Prompt central courier delivery along EVK Sampath Salai, Vepery High Road, Choolai, and Poonamallee High Road commercial zones.",
+  },
+  {
+    slug: "mandaveli",
+    name: "Mandaveli",
+    zone: "Central Chennai",
+    eta: "25–35 Minutes",
+    pincodes: ["600028"],
+    landmarks: "Mandaveli MRTS, St. Mary's Road, South Canal Bank Road",
+    hubSlug: "alwarpet-mylapore",
+    areaContext:
+      "Discreet central-south delivery covering Mandaveli Bus Terminus, St. Mary's Road, Norton Road, and Mylapore–RA Puram border avenues.",
+  },
+  {
+    slug: "aminjikarai",
+    name: "Aminjikarai",
+    zone: "Central Chennai",
+    eta: "25–40 Minutes",
+    pincodes: ["600029"],
+    landmarks: "Nelson Manickam Road, Ampa Skywalk Area, Shenoy Nagar",
+    hubSlug: "nungambakkam",
+    areaContext:
+      "Rapid delivery near Ampa Skyone Mall, Nelson Manickam Road, Pulla Avenue, and Shenoy Nagar Metro border.",
+  },
 
   // South Chennai
   {
@@ -483,6 +538,61 @@ export const CHENNAI_LOCALITIES: ChennaiLocality[] = [
     areaContext:
       "Direct dispatch along Radial Road, Madipakkam–Keelkattalai junction, and Kovilambakkam residential layouts.",
   },
+  {
+    slug: "shastri-nagar",
+    name: "Shastri Nagar",
+    zone: "South Chennai",
+    eta: "25–35 Minutes",
+    pincodes: ["600020"],
+    landmarks: "Lattice Bridge Road, 1st Avenue Shastri Nagar, Adyar",
+    hubSlug: "adyar",
+    areaContext:
+      "Ultra-quick South Chennai delivery across Shastri Nagar 1st–4th Avenues, Lattice Bridge Road, and Besant Nagar border.",
+  },
+  {
+    slug: "perumbakkam",
+    name: "Perumbakkam",
+    zone: "South Chennai",
+    eta: "40–55 Minutes",
+    pincodes: ["600100"],
+    landmarks: "Global Hospitals Road, Cheran Nagar, Sholinganallur Link",
+    hubSlug: "velachery",
+    areaContext:
+      "Dedicated South Chennai express reach for Perumbakkam high-rise communities, Global Health City corridor, and Medavakkam link road.",
+  },
+  {
+    slug: "selaiyur",
+    name: "Selaiyur",
+    zone: "South Chennai",
+    eta: "45–60 Minutes",
+    pincodes: ["600073"],
+    landmarks: "Camp Road, Tambaram East Link, Bharath Nagar",
+    hubSlug: "velachery",
+    areaContext:
+      "Same-day local courier delivery across Selaiyur, Camp Road, Velachery Main Road South, and East Tambaram neighborhoods.",
+  },
+  {
+    slug: "madambakkam",
+    name: "Madambakkam",
+    zone: "South Chennai",
+    eta: "45–60 Minutes",
+    pincodes: ["600126"],
+    landmarks: "Madambakkam Main Road, Rajakilpakkam, Sembakkam",
+    hubSlug: "velachery",
+    areaContext:
+      "Reliable South Chennai doorstep delivery reaching Madambakkam Main Road, Rajakilpakkam, and Sembakkam residential layouts.",
+  },
+  {
+    slug: "st-thomas-mount",
+    name: "St. Thomas Mount",
+    zone: "South Chennai",
+    eta: "30–45 Minutes",
+    pincodes: ["600016"],
+    landmarks: "Butt Road, Alandur Metro Junction, Kathipara South",
+    hubSlug: "velachery",
+    areaContext:
+      "Fast dispatch around St. Thomas Mount Metro & Railway Station, Butt Road, Alandur, and Officers Training Academy area.",
+  },
 
   // OMR & ECR Corridor
   {
@@ -627,6 +737,50 @@ export const CHENNAI_LOCALITIES: ChennaiLocality[] = [
     hubSlug: "omr-thoraipakkam",
     areaContext:
       "Extended South OMR dispatch reaching Kelambakkam Junction, Thaiyur, Kovalam Road, and Chettinad Health City surroundings.",
+  },
+  {
+    slug: "kandanchavadi",
+    name: "Kandanchavadi",
+    zone: "OMR & ECR Corridor",
+    eta: "30–45 Minutes",
+    pincodes: ["600096"],
+    landmarks: "OMR SP Infocity, Lifeline Hospital Zone, Perungudi",
+    hubSlug: "omr-thoraipakkam",
+    areaContext:
+      "Rapid OMR IT Expressway dispatch covering Kandanchavadi signal, SP Infocity, Apollo Specialty OMR, and nearby corporate offices.",
+  },
+  {
+    slug: "padur",
+    name: "Padur",
+    zone: "OMR & ECR Corridor",
+    eta: "45–60 Minutes",
+    pincodes: ["603103"],
+    landmarks: "OMR Padur Junction, Kazhipattur, Hindustan University Area",
+    hubSlug: "omr-thoraipakkam",
+    areaContext:
+      "Same-day South OMR courier service covering Padur Junction, Kazhipattur gated apartments, and Kelambakkam border townships.",
+  },
+  {
+    slug: "semmencherry",
+    name: "Semmencherry",
+    zone: "OMR & ECR Corridor",
+    eta: "40–55 Minutes",
+    pincodes: ["600119"],
+    landmarks: "OMR Semmencherry, Sathyabama Zone, Classic Farms South",
+    hubSlug: "omr-thoraipakkam",
+    areaContext:
+      "Direct OMR delivery covering Semmencherry tech campuses, residential towers, and Sholinganallur–Navalur corridor.",
+  },
+  {
+    slug: "uthandi",
+    name: "Uthandi",
+    zone: "OMR & ECR Corridor",
+    eta: "45–60 Minutes",
+    pincodes: ["600119"],
+    landmarks: "Uthandi Toll Plaza, ECR Beachfront Villas, VGP South",
+    hubSlug: "besant-nagar-ecr",
+    areaContext:
+      "Discreet ECR coastal delivery reaching Uthandi Toll Plaza, beach resorts, and coastal residential enclaves along East Coast Road.",
   },
 
   // West & North-West Chennai
@@ -783,6 +937,72 @@ export const CHENNAI_LOCALITIES: ChennaiLocality[] = [
     hubSlug: "anna-nagar",
     areaContext:
       "Extended North-West Chennai dispatch across Retteri Junction, Poompuhar Nagar, Kumaran Nagar, and 200 Feet Ring Road.",
+  },
+  {
+    slug: "ekkatuthangal",
+    name: "Ekkatuthangal",
+    zone: "West & North-West Chennai",
+    eta: "25–35 Minutes",
+    pincodes: ["600032"],
+    landmarks: "Ekkatuthangal Metro, Jawaharlal Nehru Salai, Olympia Park",
+    hubSlug: "guindy-porur",
+    areaContext:
+      "Ultra-fast dispatch near Ekkatuthangal Metro, Olympia Tech Park, Tamarai Tech Park, and Guindy Industrial Estate.",
+  },
+  {
+    slug: "saligramam",
+    name: "Saligramam",
+    zone: "West & North-West Chennai",
+    eta: "30–40 Minutes",
+    pincodes: ["600093"],
+    landmarks: "Arunachalam Road, Dasarathapuram, Kaveri Rangan Nagar",
+    hubSlug: "guindy-porur",
+    areaContext:
+      "Prompt West Chennai rider coverage along Arunachalam Road, Gandhi Nagar Saligramam, and Vadapalani–Virugambakkam borders.",
+  },
+  {
+    slug: "arumbakkam",
+    name: "Arumbakkam",
+    zone: "West & North-West Chennai",
+    eta: "25–40 Minutes",
+    pincodes: ["600106"],
+    landmarks: "Arumbakkam Metro, 100 Feet Road, MMDA Colony",
+    hubSlug: "anna-nagar",
+    areaContext:
+      "Quick central-west delivery covering Arumbakkam Metro Station, 100 Feet Road, Razack Garden, and MMDA Colony residences.",
+  },
+  {
+    slug: "thirumangalam",
+    name: "Thirumangalam",
+    zone: "West & North-West Chennai",
+    eta: "30–40 Minutes",
+    pincodes: ["600040"],
+    landmarks: "Thirumangalam Metro, Anna Nagar West Extension, VR Link",
+    hubSlug: "anna-nagar",
+    areaContext:
+      "Fast North-West delivery centered at Thirumangalam Metro, Park Road, Anna Nagar West Extension, and Collector Nagar.",
+  },
+  {
+    slug: "manapakkam",
+    name: "Manapakkam",
+    zone: "West & North-West Chennai",
+    eta: "35–50 Minutes",
+    pincodes: ["600125"],
+    landmarks: "L&T Infotech Park, MIOT Hospital Zone, Riverview Colony",
+    hubSlug: "guindy-porur",
+    areaContext:
+      "Dedicated Mount Poonamallee corridor delivery covering L&T IT Park, Manapakkam Main Road, and Ramapuram border apartments.",
+  },
+  {
+    slug: "villivakkam",
+    name: "Villivakkam",
+    zone: "West & North-West Chennai",
+    eta: "35–50 Minutes",
+    pincodes: ["600049"],
+    landmarks: "Villivakkam Railway Station, Sidco Nagar, ICF Colony",
+    hubSlug: "anna-nagar",
+    areaContext:
+      "Reliable same-day delivery across Villivakkam Market, Sidco Nagar, ICF Colony, and Anna Nagar North border.",
   },
 ];
 

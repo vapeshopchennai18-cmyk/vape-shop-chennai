@@ -62,7 +62,7 @@ export function CatalogSection() {
               Verified 100% Authentic Catalog
             </p>
             <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
-              Trending Devices &amp; Flavors at Vape Shop Chennai
+              Trending Disposable Vapes, Pod Kits &amp; Flavors in Chennai
             </h2>
             <p className="mt-1 text-sm text-slate-600">
               Showing {filteredItems.length} verified products with same-day
@@ -207,7 +207,7 @@ export function CatalogSection() {
                     >
                       <Image
                         src={item.image}
-                        alt={item.name}
+                        alt={`${item.name} — Vape Shop Chennai (${item.brand})`}
                         fill
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                         className="object-cover transition duration-300 group-hover:scale-105"

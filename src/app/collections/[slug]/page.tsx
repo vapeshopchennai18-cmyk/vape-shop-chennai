@@ -22,6 +22,37 @@ import {
 } from "@/data/catalog";
 import { CHENNAI_HUBS } from "@/data/locations";
 
+const COLLECTION_GUIDE: Record<
+  string,
+  { heading: string; body: string; tip: string }
+> = {
+  "disposable-vapes": {
+    heading: "Choosing the Right Disposable Vape in Chennai",
+    body: "Compare puff capacity from compact 5,000-puff devices like Elf Bar BC5000 and AF5000 up to 35,000–80,000 puff USB-C rechargeable flagships like Lost Mary MT35000 Turbo, Nasty Bolt 50K, and Geek Bar Burj 80000. All disposables ship pre-filled and factory sealed with dual-mesh coils for steady flavor.",
+    tip: "Scan the brand hologram QR sticker on delivery to confirm first-time official verification before unboxing.",
+  },
+  "pod-systems": {
+    heading: "Why Switch to a Refillable Pod System?",
+    body: "Refillable pod kits from Uwell Caliburn, Vaporesso XROS, Geekvape Aegis, and VOOPOO Argus deliver lower long-term cost per puff, adjustable wattage/airflow, and crisp flavor with 30ml imported nicotine salts. Every unit arrives factory-sealed with original warranty verification codes.",
+    tip: "Pair 0.8Ω–1.2Ω pods with 50VG/50PG salt nic e-liquids for smooth MTL draw, or 0.4Ω–0.6Ω mesh pods for warmer RDL vapor.",
+  },
+  "starter-kits": {
+    heading: "All-in-One Vape Starter Kits for Adults 21+",
+    body: "Our starter vape kits include regulated safety chips, fast USB-C charging, and matched coils or pods inside a sealed manufacturer box—making setup simple without buying separate parts. Choose compact pen/pod kits or adjustable 30W–40W regulated starter kits.",
+    tip: "Always prime new coils for 5–10 minutes after filling e-liquid before your first draw to prevent dry hits.",
+  },
+  "premium-e-liquids": {
+    heading: "Authentic Imported Salt Nic & E-Liquid Guide",
+    body: "Every 30ml bottle from Pod Salt UK, Elfliq, and Nasty Juice ships in factory-sealed packaging stored in cool, rotation-checked inventory. Balanced 50VG/50PG nicotine salt formulations wick cleanly in modern refillable pod cartridges without clogging coils.",
+    tip: "Check the batch code and tamper-evident neck ring on every bottle delivered across Chennai.",
+  },
+  "coils-and-pods": {
+    heading: "Mesh Coil Resistance & Replacement Pod Guide",
+    body: "Keeping fresh original VOOPOO Argus V2 Top-Fill cartridges and Geekvape Q Series pods on hand prevents burnt flavor and leaking. Lower ohm ratings (0.4Ω–0.6Ω) create warmer, denser vapor, while 0.8Ω–1.2Ω pods maximize battery life and smooth nicotine salt throat hit.",
+    tip: "Not sure which pod fits your Uwell, Vaporesso, VOOPOO, or Geekvape device? Share a photo on WhatsApp for instant compatibility confirmation.",
+  },
+};
+
 export function generateStaticParams() {
   return COLLECTION_PAGES.map((c) => ({ slug: c.slug }));
 }
@@ -50,11 +81,13 @@ export async function generateMetadata({
       title: col.title,
       description: col.description,
       url: `${seoConfig.siteUrl}/collections/${col.slug}`,
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: col.title }],
     },
     twitter: {
       card: "summary_large_image",
       title: col.title,
       description: col.description,
+      images: ["/opengraph-image"],
     },
   };
 }
@@ -72,6 +105,7 @@ export default async function CollectionDetailPage({
 
   const items = CATALOG_ITEMS.filter((i) => i.category === col.category);
   const otherCollections = COLLECTION_PAGES.filter((c) => c.slug !== col.slug);
+  const guide = COLLECTION_GUIDE[col.slug];
   const baseUrl = seoConfig.siteUrl;
 
   const faqs = [
@@ -82,6 +116,14 @@ export default async function CollectionDetailPage({
     {
       question: `How fast is delivery for ${col.category.toLowerCase()} in Chennai?`,
       answer: `Orders for ${col.category.toLowerCase()} are dispatched same-day from our Chennai express hubs and delivered in plain, tamper-evident packaging within 30–60 minutes across T. Nagar, Anna Nagar, Adyar, Velachery, Nungambakkam, and OMR.`,
+    },
+    {
+      question: `Is packaging discreet for ${col.category.toLowerCase()} orders in Chennai?`,
+      answer: `Yes. All ${col.category.toLowerCase()} parcels ship in plain, unbranded outer boxes with tamper-evident security tape and live WhatsApp rider updates for adults aged 21+ only.`,
+    },
+    {
+      question: `Can I check live stock and flavor or resistance options before ordering?`,
+      answer: `Yes. Message our Chennai WhatsApp desk directly from any product card to confirm current flavors, nicotine strengths, or coil compatibility before express dispatch.`,
     },
   ];
 
@@ -192,7 +234,14 @@ export default async function CollectionDetailPage({
             </h1>
 
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              {col.intro}
+              {col.intro}{" "}
+              <Link
+                href="/"
+                className="font-semibold text-[#9a7808] hover:underline"
+              >
+                {seoConfig.brandName}
+              </Link>{" "}
+              verifies every sealed package via official manufacturer QR codes.
             </p>
 
             <ul className="mt-5 grid gap-2.5 sm:grid-cols-3">
@@ -233,7 +282,7 @@ export default async function CollectionDetailPage({
                     )}
                     <Image
                       src={item.image}
-                      alt={item.name}
+                      alt={`${item.name} in Chennai — Vape Shop Chennai`}
                       fill
                       priority={idx < 4}
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
@@ -291,6 +340,21 @@ export default async function CollectionDetailPage({
               );
             })}
           </div>
+
+          {/* Category Buyer Guide */}
+          {guide && (
+            <section className="mt-10 rounded-2xl border border-slate-200 bg-white p-6 sm:p-8">
+              <h2 className="text-lg font-extrabold text-[#0f2433] sm:text-xl">
+                {guide.heading}
+              </h2>
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                {guide.body}
+              </p>
+              <p className="mt-3 rounded-xl border border-[#d3a916]/40 bg-[#d3a916]/10 px-4 py-3 text-xs font-semibold text-[#7c6106]">
+                Pro Tip: {guide.tip}
+              </p>
+            </section>
+          )}
 
           {/* Category FAQs */}
           <section className="mt-12 rounded-2xl border border-slate-200 bg-slate-50/60 p-6 sm:p-8">

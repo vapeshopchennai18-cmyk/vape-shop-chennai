@@ -39,7 +39,7 @@ export async function generateMetadata({
 
   const shortEta = location.eta.replace(/\s*Minutes?/i, " Min");
   const title = `Vape Shop in ${location.name}, Chennai | ${shortEta} Delivery`;
-  const description = `Buy 100% authentic Elf Bar, Lost Mary & Uwell Caliburn in ${location.name}, Chennai (${location.pincodes[0]}). Discreet ${shortEta} doorstep delivery.`;
+  const description = `Order 100% original vapes & pod kits in ${location.name}, Chennai (${location.pincodes[0]}). ✓ QR-Verified ✓ Discreet Box ✓ ${shortEta} Delivery.`;
   const canonicalPath = `/locations/${location.canonicalSlug}`;
 
   return {
@@ -63,11 +63,13 @@ export async function generateMetadata({
       title,
       description,
       url: `${seoConfig.siteUrl}${canonicalPath}`,
+      images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
+      images: ["/opengraph-image"],
     },
   };
 }

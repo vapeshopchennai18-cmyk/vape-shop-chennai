@@ -65,9 +65,9 @@ export function ChennaiVapeGuideSection() {
             Chennai Buyer&apos;s Guide
           </p>
           <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
-            Vape Shop Chennai —{" "}
+            Chennai Vape Price Guide,{" "}
             <span className="text-[#9a7808]">
-              Price Guide, QR Verification &amp; Express Dispatch
+              QR Verification &amp; Express Dispatch
             </span>
           </h2>
           <p className="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">

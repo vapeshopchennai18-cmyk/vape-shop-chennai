@@ -28,11 +28,13 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: `${seoConfig.siteUrl}/contact`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: pageTitle }],
   },
   twitter: {
     card: "summary_large_image",
     title: pageTitle,
     description: pageDescription,
+    images: ["/opengraph-image"],
   },
 };
 
@@ -149,7 +151,7 @@ export default function ContactRoutePage() {
 
                 <div className="mt-4">
                   <Link
-                    href="/#locations"
+                    href="/locations"
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-[#9a7808] transition hover:text-[#7c6106]"
                   >
                     <svg

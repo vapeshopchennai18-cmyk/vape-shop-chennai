@@ -12,8 +12,8 @@ export function AboutSection() {
               About Us
             </p>
             <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
-              Vape Shop Chennai – Premium Vapes,{" "}
-              <span className="text-[#9a7808]">Pods &amp; E-Liquids</span>
+              Chennai&apos;s Trusted Online Vape Store –{" "}
+              <span className="text-[#9a7808]">Pods, Disposables &amp; E-Liquids</span>
             </h2>
 
             <div className="mt-5 space-y-4 text-sm leading-relaxed text-slate-600 sm:text-base">

@@ -40,12 +40,12 @@ export function Header() {
       {/* Main Navigation Bar */}
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
         <Link
-          href="/#top"
+          href="/"
           className="inline-flex items-center rounded-xl bg-white px-2.5 py-1 shadow-sm transition hover:opacity-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#d3a916]"
         >
           <Image
             src="/logo.png"
-            alt="Vape Shop Chennai"
+            alt="Vape Shop Chennai — Official Authentic Vape Store"
             width={180}
             height={48}
             priority

@@ -39,6 +39,13 @@ export function SiteJsonLd() {
             name: seoConfig.region,
           },
         },
+        knowsAbout: [
+          "Vape Shop Chennai",
+          "Disposable Vapes",
+          "Refillable Pod Systems",
+          "Nicotine Salt E-Liquids",
+          "Same-Day Vape Delivery Chennai",
+        ],
       },
       {
         "@type": "WebSite",
@@ -107,6 +114,11 @@ export function HomeJsonLd() {
           addressLocality: seoConfig.city,
           addressRegion: seoConfig.region,
           addressCountry: seoConfig.countryCode,
+        },
+        geo: {
+          "@type": "GeoCoordinates",
+          latitude: 13.0827,
+          longitude: 80.2707,
         },
         areaServed: [
           {

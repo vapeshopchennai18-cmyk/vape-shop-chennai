@@ -16,7 +16,7 @@ export default function NotFound() {
         <p className="mt-3 max-w-md text-sm leading-relaxed text-slate-600">
           The link you followed may be outdated. Explore Vape Shop Chennai for
           100% authentic disposable vapes, pod kits, and 30–60 minute local
-          delivery across 55 Chennai neighborhoods.
+          delivery across 75+ Chennai neighborhoods.
         </p>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <Link

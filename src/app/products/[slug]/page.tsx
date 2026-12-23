@@ -51,11 +51,11 @@ function buildProductSeoTitle(name: string): string {
 
 function buildProductSeoDescription(product: CatalogItem): string {
   const price = formatInr(product.price);
-  const full = `Buy 100% original ${product.name} in Chennai at ${price}. QR-verified authentic stock with discreet 30–60 min same-day delivery.`;
+  const full = `Buy 100% original ${product.name} in Chennai at ${price}. ✓ QR-Verified ✓ Discreet Box ✓ 30–60 Min Same-Day Delivery.`;
   if (full.length <= 156) return full;
-  const compact = `Order original ${product.name} in Chennai (${price}). QR-verified authentic stock with 30–60 min discreet delivery.`;
+  const compact = `Order original ${product.name} in Chennai (${price}). ✓ QR-Verified ✓ Discreet Box ✓ 30–60 Min Delivery.`;
   if (compact.length <= 156) return compact;
-  return `Buy authentic ${product.name.slice(0, 48).trim()} in Chennai (${price}) with 30–60 min discreet QR-verified delivery.`;
+  return `Buy ${product.name.slice(0, 52).trim()} in Chennai (${price}). ✓ QR-Verified ✓ 30–60 Min Delivery.`;
 }
 
 export function generateStaticParams() {
@@ -330,7 +330,11 @@ export default async function ProductDetailPage({
               </p>
 
               <h3 className="mt-6 text-sm font-extrabold text-[#0f2433]">
-                Why Buy {product.brand} from {seoConfig.brandName}?
+                Why Buy {product.brand} from{" "}
+                <Link href="/" className="text-[#9a7808] hover:underline">
+                  {seoConfig.brandName}
+                </Link>
+                ?
               </h3>
               <ul className="mt-3 space-y-2 text-xs leading-relaxed text-slate-600">
                 <li>
@@ -476,7 +480,7 @@ export default async function ProductDetailPage({
                   <div className="relative aspect-square w-full overflow-hidden rounded-xl bg-slate-50">
                     <Image
                       src={item.image}
-                      alt={item.name}
+                      alt={`${item.name} — Vape Shop Chennai`}
                       fill
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                       className="object-cover transition duration-300 group-hover:scale-105"

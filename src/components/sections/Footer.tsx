@@ -65,12 +65,12 @@ export function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-4">
             <Link
-              href="/#top"
+              href="/"
               className="inline-flex items-center rounded-xl bg-white px-3 py-1.5 shadow-sm transition hover:opacity-95"
             >
               <Image
                 src="/logo.png"
-                alt="Vape Shop Chennai"
+                alt="Vape Shop Chennai — Authentic Disposable Vapes & Pod Kits"
                 width={180}
                 height={48}
                 className="h-10 w-auto object-contain"

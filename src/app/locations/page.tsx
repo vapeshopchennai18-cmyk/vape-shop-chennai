@@ -11,9 +11,9 @@ import {
   LOCATION_ZONES,
 } from "@/data/locations";
 
-const pageTitle = `55 Chennai Delivery Areas & Hubs | ${seoConfig.brandName}`;
+const pageTitle = `75 Chennai Delivery Areas & Hubs | ${seoConfig.brandName}`;
 const pageDescription =
-  "Explore Vape Shop Chennai 30–60 min delivery across 55 Chennai areas including T. Nagar, Anna Nagar, Adyar, Velachery, OMR & ECR.";
+  "Explore Vape Shop Chennai 30–60 min delivery across 75 Chennai areas including T. Nagar, Anna Nagar, Adyar, Velachery, OMR & ECR.";
 
 export const metadata: Metadata = {
   title: pageTitle,
@@ -28,11 +28,13 @@ export const metadata: Metadata = {
     title: pageTitle,
     description: pageDescription,
     url: `${seoConfig.siteUrl}/locations`,
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: pageTitle }],
   },
   twitter: {
     card: "summary_large_image",
     title: pageTitle,
     description: pageDescription,
+    images: ["/opengraph-image"],
   },
 };
 
@@ -113,7 +115,13 @@ export default function LocationsPage() {
             </h1>
 
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
-              We operate dedicated local dispatch routes across Chennai to
+              <Link
+                href="/"
+                className="font-semibold text-[#9a7808] hover:underline"
+              >
+                {seoConfig.brandName}
+              </Link>{" "}
+              operates dedicated local dispatch routes across Chennai to
               deliver authentic, QR-verified devices within 25 to 60 minutes.
               Select your neighborhood below to check pin code coverage,
               estimated delivery times, and key landmarks.

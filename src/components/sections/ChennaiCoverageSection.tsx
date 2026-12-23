@@ -15,10 +15,10 @@ export function ChennaiCoverageSection() {
               Complete Chennai Local SEO Directory
             </p>
             <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
-              Vape Shop Chennai —{" "}
               <span className="text-[#9a7808]">
-                {CHENNAI_LOCALITIES.length} Express Delivery Locations
-              </span>
+                {CHENNAI_LOCALITIES.length} Express Vape Delivery Locations
+              </span>{" "}
+              Across Chennai
             </h2>
             <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600">
               Looking for a trusted{" "}

@@ -117,7 +117,7 @@ export function LocationProductsStrip({
                 )}
                 <Image
                   src={item.image}
-                  alt={`${item.name} — available in ${areaName || "Chennai"}`}
+                  alt={`${item.name} — Vape Shop Chennai delivery in ${areaName || "Chennai"}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                   className="object-cover transition duration-300 group-hover:scale-105"
