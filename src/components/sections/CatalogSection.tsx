@@ -17,6 +17,7 @@ export function CatalogSection() {
   const { buildProductWaHref } = useDynamicContact();
   const [activeCategory, setActiveCategory] = useState<ProductCategory>("All");
   const [searchQuery, setSearchQuery] = useState("");
+  const [showAllProducts, setShowAllProducts] = useState(false);
   const [savedIds, setSavedIds] = useState<Record<string, boolean>>({});
   const clientOrigin = useSyncExternalStore(
     () => () => {},
@@ -35,7 +36,14 @@ export function CatalogSection() {
         activeCategory === "All" || item.category === activeCategory;
       if (!matchesCategory) return false;
       if (!q) return true;
-      return (
+      const isDefaultCollapsed =
+    activeCategory === "All" && !searchQuery.trim() && !showAllProducts;
+  const displayedItems = isDefaultCollapsed
+    ? filteredItems.slice(0, 12)
+    : filteredItems;
+  const remainingItems = isDefaultCollapsed ? filteredItems.slice(12) : [];
+
+  return (
         item.name.toLowerCase().includes(q) ||
         item.brand.toLowerCase().includes(q) ||
         item.category.toLowerCase().includes(q) ||
@@ -44,6 +52,13 @@ export function CatalogSection() {
       );
     });
   }, [activeCategory, searchQuery]);
+
+  const isDefaultCollapsed =
+    activeCategory === "All" && !searchQuery.trim() && !showAllProducts;
+  const displayedItems = isDefaultCollapsed
+    ? filteredItems.slice(0, 12)
+    : filteredItems;
+  const remainingItems = isDefaultCollapsed ? filteredItems.slice(12) : [];
 
   return (
     <section
@@ -54,7 +69,7 @@ export function CatalogSection() {
         {/* Section Header */}
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+            <p className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#856705]">
               <span
                 className="inline-block h-2 w-2 rounded-full bg-[#d3a916]"
                 aria-hidden="true"
@@ -65,8 +80,8 @@ export function CatalogSection() {
               Trending Disposable Vapes, Pod Kits &amp; Flavors in Chennai
             </h2>
             <p className="mt-1 text-sm text-slate-600">
-              Showing {filteredItems.length} verified products with same-day
-              Chennai dispatch (30–60 Mins Delivery)
+              Showing {displayedItems.length} of {filteredItems.length} verified
+              products with same-day Chennai dispatch (30–60 Mins Delivery)
             </p>
           </div>
 
@@ -106,7 +121,14 @@ export function CatalogSection() {
         >
           {PRODUCT_CATEGORIES.map((cat) => {
             const isSelected = activeCategory === cat.label;
-            return (
+            const isDefaultCollapsed =
+    activeCategory === "All" && !searchQuery.trim() && !showAllProducts;
+  const displayedItems = isDefaultCollapsed
+    ? filteredItems.slice(0, 12)
+    : filteredItems;
+  const remainingItems = isDefaultCollapsed ? filteredItems.slice(12) : [];
+
+  return (
               <button
                 key={cat.label}
                 type="button"
@@ -153,7 +175,7 @@ export function CatalogSection() {
           </div>
         ) : (
           <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {filteredItems.map((item) => {
+            {displayedItems.map((item) => {
               const saveAmount = Math.max(0, item.mrp - item.price);
               const discountPct =
                 item.mrp > 0 ? Math.round((saveAmount / item.mrp) * 100) : 0;
@@ -165,7 +187,14 @@ export function CatalogSection() {
                 origin: clientOrigin,
               });
 
-              return (
+              const isDefaultCollapsed =
+    activeCategory === "All" && !searchQuery.trim() && !showAllProducts;
+  const displayedItems = isDefaultCollapsed
+    ? filteredItems.slice(0, 12)
+    : filteredItems;
+  const remainingItems = isDefaultCollapsed ? filteredItems.slice(12) : [];
+
+  return (
                 <article
                   key={item.id}
                   className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-3.5 shadow-sm transition hover:border-[#d3a916] hover:shadow-md"
@@ -187,7 +216,7 @@ export function CatalogSection() {
                           : `Save ${item.name}`
                       }
                       aria-pressed={isSaved}
-                      className="absolute right-2.5 top-2.5 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-white/95 text-slate-700 shadow-sm transition hover:text-[#9a7808]"
+                      className="absolute right-2.5 top-2.5 z-10 flex h-8 w-8 items-center justify-center rounded-full bg-white/95 text-slate-700 shadow-sm transition hover:text-[#856705]"
                     >
                       <svg
                         className="h-4 w-4"
@@ -219,14 +248,14 @@ export function CatalogSection() {
                   <div className="mt-3.5 flex flex-1 flex-col">
                     <Link
                       href={`/collections/${getCollectionSlugByCategory(item.category)}`}
-                      className="text-[10px] font-extrabold uppercase tracking-wider text-[#9a7808] hover:underline"
+                      className="inline-block py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#856705] hover:underline"
                     >
                       {item.brand} • {item.category}
                     </Link>
 
                     <Link
                       href={`/products/${item.slug}`}
-                      className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#9a7808]"
+                      className="mt-0.5 line-clamp-2 py-0.5 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#856705]"
                     >
                       {item.name}
                     </Link>
@@ -274,6 +303,49 @@ export function CatalogSection() {
                 </article>
               );
             })}
+          </div>
+        )}
+
+        {/* Show All CTA & Crawlable Full-Catalog Directory */}
+        {remainingItems.length > 0 && (
+          <div className="mt-8 rounded-2xl border border-slate-200 bg-slate-50/70 p-6">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <h3 className="text-base font-extrabold text-[#0f2433]">
+                  More Verified Vapes, Pod Kits &amp; E-Liquids ({remainingItems.length} more)
+                </h3>
+                <p className="mt-1 text-xs text-slate-600">
+                  Expand all cards here or select any device directly for specs and 30–60 min Chennai delivery.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => setShowAllProducts(true)}
+                  className="rounded-xl bg-[#d3a916] px-4 py-2.5 text-xs font-extrabold text-[#0f2433] shadow-sm transition hover:bg-[#be9712]"
+                >
+                  Load All {CATALOG_ITEMS.length} Product Cards
+                </button>
+                <Link
+                  href="/products"
+                  className="rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-[#0f2433] transition hover:border-[#d3a916]"
+                >
+                  Full Catalog Page →
+                </Link>
+              </div>
+            </div>
+
+            <div className="mt-4 flex flex-wrap gap-2">
+              {remainingItems.map((item) => (
+                <Link
+                  key={item.id}
+                  href={`/products/${item.slug}`}
+                  className="inline-flex items-center rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-semibold text-[#0f2433] transition hover:border-[#d3a916] hover:text-[#856705]"
+                >
+                  {item.name}
+                </Link>
+              ))}
+            </div>
           </div>
         )}
       </div>

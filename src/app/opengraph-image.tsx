@@ -105,7 +105,7 @@ export default function OpenGraphImage() {
             }}
           >
             <span>Vape Shop Chennai —&nbsp;</span>
-            <span style={{ color: "#9a7808" }}>#1 Authentic Store</span>
+            <span style={{ color: "#856705" }}>#1 Authentic Store</span>
             <span>&nbsp;&amp; 30-Min Fast Delivery</span>
           </div>
           <div

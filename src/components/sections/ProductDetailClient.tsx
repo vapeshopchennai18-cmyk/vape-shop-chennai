@@ -49,7 +49,7 @@ export function ProductDetailClient({ product }: { product: CatalogItem }) {
         {product.name}
       </h1>
 
-      <p className="mt-2 text-xs font-semibold text-[#9a7808]">
+      <p className="mt-2 text-xs font-semibold text-[#856705]">
         {product.spec}
       </p>
 
@@ -123,7 +123,7 @@ export function ProductDetailClient({ product }: { product: CatalogItem }) {
       {/* Delivery & Payment Info */}
       <div className="mt-6 space-y-1.5 border-t border-slate-200 pt-4 text-xs text-slate-600">
         <p>
-          <strong className="text-[#9a7808]">Chennai Delivery:</strong> 30–60
+          <strong className="text-[#856705]">Chennai Delivery:</strong> 30–60
           Minutes (T. Nagar, Anna Nagar, Adyar, Velachery, OMR, Nungambakkam)
         </p>
         <p>

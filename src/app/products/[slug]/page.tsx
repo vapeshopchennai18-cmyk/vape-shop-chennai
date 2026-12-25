@@ -253,7 +253,7 @@ export default async function ProductDetailPage({
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li className="font-semibold text-[#9a7808]">{product.name}</li>
+              <li className="font-semibold text-[#856705]">{product.name}</li>
             </ol>
           </nav>
 
@@ -331,7 +331,7 @@ export default async function ProductDetailPage({
 
               <h3 className="mt-6 text-sm font-extrabold text-[#0f2433]">
                 Why Buy {product.brand} from{" "}
-                <Link href="/" className="text-[#9a7808] hover:underline">
+                <Link href="/" className="text-[#856705] hover:underline">
                   {seoConfig.brandName}
                 </Link>
                 ?
@@ -373,7 +373,7 @@ export default async function ProductDetailPage({
                   <dd className="font-bold text-[#0f2433]">
                     <Link
                       href={`/collections/${collectionSlug}`}
-                      className="text-[#9a7808] underline decoration-[#d3a916] underline-offset-4 hover:text-[#7c6106]"
+                      className="text-[#856705] underline decoration-[#d3a916] underline-offset-4 hover:text-[#7c6106]"
                     >
                       {product.category}
                     </Link>
@@ -411,7 +411,7 @@ export default async function ProductDetailPage({
                 </div>
                 <div className="flex justify-between gap-4 py-3">
                   <dt className="text-slate-500">Dispatch Hub</dt>
-                  <dd className="font-bold text-[#9a7808]">
+                  <dd className="font-bold text-[#856705]">
                     Chennai Express Hub
                   </dd>
                 </div>
@@ -447,7 +447,7 @@ export default async function ProductDetailPage({
               <div>
                 <h2 className="text-xl font-extrabold text-[#0f2433] sm:text-2xl">
                   Frequently Bought Together in{" "}
-                  <span className="text-[#9a7808]">Chennai</span>
+                  <span className="text-[#856705]">Chennai</span>
                 </h2>
                 <p className="mt-1 text-xs text-slate-600">
                   More verified {product.category.toLowerCase()} at{" "}
@@ -457,13 +457,13 @@ export default async function ProductDetailPage({
               <div className="flex items-center gap-4">
                 <Link
                   href={`/collections/${collectionSlug}`}
-                  className="text-xs font-extrabold text-[#0f2433] hover:text-[#9a7808]"
+                  className="text-xs font-extrabold text-[#0f2433] hover:text-[#856705]"
                 >
                   All {product.category} →
                 </Link>
                 <Link
                   href="/products"
-                  className="text-xs font-extrabold text-[#9a7808] hover:text-[#7c6106]"
+                  className="text-xs font-extrabold text-[#856705] hover:text-[#7c6106]"
                 >
                   Full Catalog →
                 </Link>
@@ -486,7 +486,7 @@ export default async function ProductDetailPage({
                       className="object-cover transition duration-300 group-hover:scale-105"
                     />
                   </div>
-                  <h3 className="mt-3 line-clamp-2 text-xs font-extrabold text-[#0f2433] group-hover:text-[#9a7808]">
+                  <h3 className="mt-3 line-clamp-2 text-xs font-extrabold text-[#0f2433] group-hover:text-[#856705]">
                     {item.name}
                   </h3>
                   <div className="mt-2 flex items-center justify-between">
@@ -510,7 +510,7 @@ export default async function ProductDetailPage({
               </h2>
               <Link
                 href="/locations"
-                className="text-xs font-extrabold text-[#9a7808] hover:text-[#7c6106]"
+                className="text-xs font-extrabold text-[#856705] hover:text-[#7c6106]"
               >
                 All Chennai Areas →
               </Link>

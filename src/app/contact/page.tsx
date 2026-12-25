@@ -102,7 +102,7 @@ export default function ContactRoutePage() {
 
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0f2433] sm:text-4xl lg:text-5xl">
               Contact{" "}
-              <span className="text-[#9a7808]">{seoConfig.brandName}</span>
+              <span className="text-[#856705]">{seoConfig.brandName}</span>
             </h1>
             <p className="mt-2.5 max-w-2xl text-sm text-slate-600 sm:text-base">
               Fastest way to reach us is via WhatsApp or our quick stock inquiry
@@ -117,7 +117,7 @@ export default function ContactRoutePage() {
                 </h2>
                 <p className="mt-1.5 text-sm font-semibold text-slate-700">
                   Chennai Express WhatsApp Desk •{" "}
-                  <DynamicPhoneLink className="text-[#9a7808] hover:underline" />
+                  <DynamicPhoneLink className="text-[#856705] hover:underline" />
                 </p>
 
                 <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -152,7 +152,7 @@ export default function ContactRoutePage() {
                 <div className="mt-4">
                   <Link
                     href="/locations"
-                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#9a7808] transition hover:text-[#7c6106]"
+                    className="inline-flex items-center gap-1.5 text-xs font-bold text-[#856705] transition hover:text-[#7c6106]"
                   >
                     <svg
                       className="h-3.5 w-3.5"
@@ -181,12 +181,12 @@ export default function ContactRoutePage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div className="grid items-start gap-8 lg:grid-cols-12">
               <div className="lg:col-span-5">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+                <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
                   Fast Order &amp; Stock Check
                 </p>
                 <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
                   Order or Enquire for{" "}
-                  <span className="text-[#9a7808]">Chennai Delivery</span>
+                  <span className="text-[#856705]">Chennai Delivery</span>
                 </h2>
                 <p className="mt-3 text-sm leading-relaxed text-slate-600">
                   Confirm live flavor availability, device recommendations, and

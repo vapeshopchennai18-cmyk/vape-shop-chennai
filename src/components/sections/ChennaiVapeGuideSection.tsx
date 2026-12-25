@@ -61,12 +61,12 @@ export function ChennaiVapeGuideSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="max-w-3xl">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
             Chennai Buyer&apos;s Guide
           </p>
           <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
             Chennai Vape Price Guide,{" "}
-            <span className="text-[#9a7808]">
+            <span className="text-[#856705]">
               QR Verification &amp; Express Dispatch
             </span>
           </h2>
@@ -101,7 +101,7 @@ export function ChennaiVapeGuideSection() {
                   <td className="px-4 py-3.5 font-extrabold text-[#0f2433]">
                     <Link
                       href={`/collections/${row.slug}`}
-                      className="text-[#0f2433] underline decoration-[#d3a916] underline-offset-4 hover:text-[#9a7808]"
+                      className="text-[#0f2433] underline decoration-[#d3a916] underline-offset-4 hover:text-[#856705]"
                     >
                       {row.category}
                     </Link>
@@ -116,7 +116,7 @@ export function ChennaiVapeGuideSection() {
                     {row.specHighlight}
                   </td>
                   <td className="px-4 py-3.5 text-slate-600">{row.bestFor}</td>
-                  <td className="px-4 py-3.5 font-extrabold text-[#9a7808]">
+                  <td className="px-4 py-3.5 font-extrabold text-[#856705]">
                     {formatInr(row.minPrice)}
                   </td>
                 </tr>
@@ -179,21 +179,21 @@ export function ChennaiVapeGuideSection() {
                 Ideal if you want zero refilling or coil changes. Models like{" "}
                 <Link
                   href="/products/elfbar-bc5000-disposable-vape-grape-energy"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Elfbar BC5000
                 </Link>
                 ,{" "}
                 <Link
                   href="/products/lost-mary-mt35000-turbo-disposable-vape-pineapple-lime"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Lost Mary MT35000 Turbo
                 </Link>
                 , and{" "}
                 <Link
                   href="/products/nasty-bolt-50k-hyper-puff-disposable-vape"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Nasty Bolt 50K
                 </Link>{" "}
@@ -208,14 +208,14 @@ export function ChennaiVapeGuideSection() {
                 per ml. Top choices include{" "}
                 <Link
                   href="/products/uwell-caliburn-g3-pro-35w-pod-system"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Uwell Caliburn G3 Pro
                 </Link>{" "}
                 and{" "}
                 <Link
                   href="/products/vaporesso-xros-5-pod-system-kit"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Vaporesso XROS 5
                 </Link>{" "}
@@ -228,7 +228,7 @@ export function ChennaiVapeGuideSection() {
                 Instead of waiting 4–6 days for outstation shipping,{" "}
                 <Link
                   href="/locations"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Vape Shop Chennai delivery hubs
                 </Link>{" "}

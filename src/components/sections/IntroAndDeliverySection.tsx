@@ -35,7 +35,7 @@ export function IntroAndDeliverySection() {
 
               <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0f2433] sm:text-4xl lg:text-5xl lg:leading-[1.12]">
                 Vape Shop Chennai —{" "}
-                <span className="text-[#9a7808]">#1 Authentic Store</span> &amp;
+                <span className="text-[#856705]">#1 Authentic Store</span> &amp;
                 30-Min Fast Delivery
               </h1>
 
@@ -73,7 +73,7 @@ export function IntroAndDeliverySection() {
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-bold text-[#0f2433] transition hover:border-[#d3a916] hover:bg-[#d3a916]/5"
                 >
                   <svg
-                    className="h-4 w-4 text-[#9a7808]"
+                    className="h-4 w-4 text-[#856705]"
                     viewBox="0 0 24 24"
                     fill="none"
                     stroke="currentColor"
@@ -91,7 +91,7 @@ export function IntroAndDeliverySection() {
             {/* Right Trust Stat Cards */}
             <div className="grid grid-cols-3 gap-3 lg:col-span-4">
               <div className="flex flex-col items-center justify-center rounded-2xl border border-slate-200 bg-slate-50/70 p-4 text-center">
-                <span className="text-xl font-extrabold text-[#9a7808] sm:text-2xl">
+                <span className="text-xl font-extrabold text-[#856705] sm:text-2xl">
                   100%
                 </span>
                 <span className="mt-1 text-xs font-medium text-slate-600">
@@ -124,7 +124,7 @@ export function IntroAndDeliverySection() {
           >
             <div className="flex flex-wrap items-center justify-between gap-4">
               <div>
-                <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#9a7808]">
+                <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#856705]">
                   <span
                     className="inline-block h-2 w-2 rounded-full bg-[#d3a916]"
                     aria-hidden="true"
@@ -169,7 +169,7 @@ export function IntroAndDeliverySection() {
                     }`}
                   >
                     <svg
-                      className="h-3 w-3 text-[#9a7808]"
+                      className="h-3 w-3 text-[#856705]"
                       viewBox="0 0 24 24"
                       fill="currentColor"
                       aria-hidden="true"
@@ -177,7 +177,7 @@ export function IntroAndDeliverySection() {
                       <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" />
                     </svg>
                     <span>{area.name}</span>
-                    <span className="text-[11px] text-slate-500">
+                    <span className="text-[11px] text-slate-700">
                       ({area.eta})
                     </span>
                   </Link>
@@ -194,7 +194,7 @@ export function IntroAndDeliverySection() {
                 {activeArea.name}
               </Link>{" "}
               ({activeArea.zone}) — Estimated express dispatch:{" "}
-              <strong className="text-[#9a7808]">{activeArea.eta}</strong>.
+              <strong className="text-[#856705]">{activeArea.eta}</strong>.
             </p>
           </div>
         </div>

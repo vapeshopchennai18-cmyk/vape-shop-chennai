@@ -226,7 +226,7 @@ export default async function LocationDetailPage({
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li className="font-semibold text-[#9a7808]">{location.name}</li>
+              <li className="font-semibold text-[#856705]">{location.name}</li>
             </ol>
           </nav>
 
@@ -241,7 +241,7 @@ export default async function LocationDetailPage({
 
                 <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0f2433] sm:text-4xl lg:text-5xl">
                   Vape Shop in{" "}
-                  <span className="text-[#9a7808]">{location.name}</span>,
+                  <span className="text-[#856705]">{location.name}</span>,
                   Chennai
                 </h1>
 
@@ -290,7 +290,7 @@ export default async function LocationDetailPage({
                     <dt className="font-semibold text-slate-500">
                       Estimated Delivery
                     </dt>
-                    <dd className="mt-0.5 font-bold text-[#9a7808]">
+                    <dd className="mt-0.5 font-bold text-[#856705]">
                       {location.eta}
                     </dd>
                   </div>
@@ -340,7 +340,7 @@ export default async function LocationDetailPage({
                 {zoneProfile.riderNote} Customers ordering from{" "}
                 <strong className="text-[#0f2433]">{location.landmarks}</strong>{" "}
                 receive live WhatsApp dispatch confirmation and estimated arrival
-                within <strong className="text-[#9a7808]">{location.eta}</strong>.
+                within <strong className="text-[#856705]">{location.eta}</strong>.
               </p>
               <p className="mt-3 text-xs leading-relaxed text-slate-600 sm:text-sm">
                 {zoneProfile.packagingNote}
@@ -358,7 +358,7 @@ export default async function LocationDetailPage({
                 Every unit from{" "}
                 <Link
                   href="/"
-                  className="font-semibold text-[#9a7808] hover:underline"
+                  className="font-semibold text-[#856705] hover:underline"
                 >
                   Vape Shop Chennai
                 </Link>{" "}
@@ -426,7 +426,7 @@ export default async function LocationDetailPage({
               </h2>
               <Link
                 href="/locations"
-                className="text-xs font-extrabold text-[#9a7808] hover:text-[#7c6106]"
+                className="text-xs font-extrabold text-[#856705] hover:text-[#7c6106]"
               >
                 All Chennai Locations →
               </Link>

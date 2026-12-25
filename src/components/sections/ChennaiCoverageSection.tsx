@@ -6,16 +6,16 @@ export function ChennaiCoverageSection() {
   return (
     <section
       id="chennai-delivery-directory"
-      className="border-b border-slate-200 bg-slate-50/40 py-14 scroll-mt-24"
+      className="cv-auto border-b border-slate-200 bg-slate-50/40 py-14 scroll-mt-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 md:flex-row md:items-end">
           <div>
-            <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
               Complete Chennai Local SEO Directory
             </p>
             <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
-              <span className="text-[#9a7808]">
+              <span className="text-[#856705]">
                 {CHENNAI_LOCALITIES.length} Express Vape Delivery Locations
               </span>{" "}
               Across Chennai
@@ -94,7 +94,7 @@ export function ChennaiCoverageSection() {
             </div>
             <Link
               href="/products"
-              className="shrink-0 text-xs font-extrabold text-[#9a7808] hover:text-[#7c6106]"
+              className="shrink-0 text-xs font-extrabold text-[#856705] hover:text-[#7c6106]"
             >
               View All 52 Products →
             </Link>

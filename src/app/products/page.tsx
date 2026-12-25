@@ -116,7 +116,7 @@ export default function ProductsIndexPage() {
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li className="font-semibold text-[#9a7808]">All Products</li>
+              <li className="font-semibold text-[#856705]">All Products</li>
             </ol>
           </nav>
 
@@ -126,14 +126,14 @@ export default function ProductsIndexPage() {
             </span>
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0f2433] sm:text-4xl lg:text-5xl">
               {seoConfig.brandName} —{" "}
-              <span className="text-[#9a7808]">Complete Catalog</span>
+              <span className="text-[#856705]">Complete Catalog</span>
             </h1>
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
               Every device, pod kit, replacement cartridge, and imported nicotine
               salt in our{" "}
               <Link
                 href="/"
-                className="font-semibold text-[#9a7808] hover:underline"
+                className="font-semibold text-[#856705] hover:underline"
               >
                 {seoConfig.brandName}
               </Link>{" "}
@@ -155,7 +155,7 @@ export default function ProductsIndexPage() {
                   className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-bold text-[#0f2433] transition hover:border-[#d3a916] hover:bg-[#d3a916]/10"
                 >
                   <span>{col.category}</span>
-                  <span className="rounded-md bg-white px-2 py-0.5 text-[11px] font-extrabold text-[#9a7808]">
+                  <span className="rounded-md bg-white px-2 py-0.5 text-[11px] font-extrabold text-[#856705]">
                     {count}
                   </span>
                 </Link>
@@ -197,14 +197,14 @@ export default function ProductsIndexPage() {
                   <div className="mt-3.5 flex flex-1 flex-col">
                     <Link
                       href={`/collections/${getCollectionSlugByCategory(item.category)}`}
-                      className="text-[10px] font-extrabold uppercase tracking-wider text-[#9a7808] hover:underline"
+                      className="inline-block py-1 text-[11px] font-extrabold uppercase tracking-wider text-[#856705] hover:underline"
                     >
                       {item.brand} • {item.category}
                     </Link>
 
                     <Link
                       href={`/products/${item.slug}`}
-                      className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#9a7808]"
+                      className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#856705]"
                     >
                       {item.name}
                     </Link>

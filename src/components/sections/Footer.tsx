@@ -59,7 +59,7 @@ const TRENDING_LINK_MAP: Record<string, string> = {
 
 export function Footer() {
   return (
-    <footer className="bg-[#0b1b27] text-slate-300">
+    <footer className="cv-auto bg-[#0b1b27] text-slate-300">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
           {/* Brand Column */}

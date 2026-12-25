@@ -40,13 +40,13 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="border-b border-slate-200 bg-slate-50/60 py-14 scroll-mt-24"
+      className="cv-auto border-b border-slate-200 bg-slate-50/60 py-14 scroll-mt-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Left Info */}
           <div className="lg:col-span-5">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
               Order &amp; Stock Inquiry
             </p>
             <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
@@ -70,7 +70,7 @@ export function ContactSection() {
                 <span className="font-semibold text-slate-500">
                   Express Dispatch
                 </span>
-                <span className="font-bold text-[#9a7808]">
+                <span className="font-bold text-[#856705]">
                   {seoConfig.deliveryEta}
                 </span>
               </div>

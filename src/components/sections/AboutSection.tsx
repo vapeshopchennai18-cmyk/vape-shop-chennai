@@ -8,12 +8,12 @@ export function AboutSection() {
         <div className="grid items-start gap-10 lg:grid-cols-12">
           {/* Left Copy */}
           <div className="lg:col-span-7">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
               About Us
             </p>
             <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
               Chennai&apos;s Trusted Online Vape Store –{" "}
-              <span className="text-[#9a7808]">Pods, Disposables &amp; E-Liquids</span>
+              <span className="text-[#856705]">Pods, Disposables &amp; E-Liquids</span>
             </h2>
 
             <div className="mt-5 space-y-4 text-sm leading-relaxed text-slate-600 sm:text-base">

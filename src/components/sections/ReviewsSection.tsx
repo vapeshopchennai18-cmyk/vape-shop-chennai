@@ -202,7 +202,11 @@ const CHENNAI_REVIEWS: CustomerReview[] = [
 
 function FiveStars() {
   return (
-    <div className="flex items-center gap-0.5 text-[#d3a916]" aria-label="5 out of 5 stars">
+    <div
+      role="img"
+      className="flex items-center gap-0.5 text-[#d3a916]"
+      aria-label="5 out of 5 stars"
+    >
       {Array.from({ length: 5 }).map((_, idx) => (
         <svg
           key={idx}
@@ -228,16 +232,16 @@ export function ReviewsSection() {
   return (
     <section
       id="reviews"
-      className="border-b border-slate-200 bg-white py-14 scroll-mt-24"
+      className="cv-auto border-b border-slate-200 bg-white py-14 scroll-mt-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
             Reviews
           </p>
           <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
-            Loved across <span className="text-[#9a7808]">Chennai</span>
+            Loved across <span className="text-[#856705]">Chennai</span>
           </h2>
 
           <div className="mt-4 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-slate-200 bg-white px-4 py-1.5 shadow-sm">
@@ -282,7 +286,7 @@ export function ReviewsSection() {
                     <p className="flex items-center gap-1 text-xs font-extrabold text-[#0f2433]">
                       <span>{review.name}</span>
                       <span
-                        className="text-[#9a7808]"
+                        className="text-[#856705]"
                         title="Verified Buyer"
                         aria-hidden="true"
                       >

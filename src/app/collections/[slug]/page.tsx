@@ -220,7 +220,7 @@ export default async function CollectionDetailPage({
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li className="font-semibold text-[#9a7808]">{col.category}</li>
+              <li className="font-semibold text-[#856705]">{col.category}</li>
             </ol>
           </nav>
 
@@ -237,7 +237,7 @@ export default async function CollectionDetailPage({
               {col.intro}{" "}
               <Link
                 href="/"
-                className="font-semibold text-[#9a7808] hover:underline"
+                className="font-semibold text-[#856705] hover:underline"
               >
                 {seoConfig.brandName}
               </Link>{" "}
@@ -250,7 +250,7 @@ export default async function CollectionDetailPage({
                   key={highlight}
                   className="rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-xs font-semibold text-[#0f2433]"
                 >
-                  <span className="mr-1.5 text-[#9a7808]" aria-hidden="true">
+                  <span className="mr-1.5 text-[#856705]" aria-hidden="true">
                     ✓
                   </span>
                   {highlight}
@@ -291,12 +291,12 @@ export default async function CollectionDetailPage({
                   </Link>
 
                   <div className="mt-3.5 flex flex-1 flex-col">
-                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#9a7808]">
+                    <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#856705]">
                       {item.brand} • {item.category}
                     </p>
                     <Link
                       href={`/products/${item.slug}`}
-                      className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#9a7808]"
+                      className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#856705]"
                     >
                       {item.name}
                     </Link>

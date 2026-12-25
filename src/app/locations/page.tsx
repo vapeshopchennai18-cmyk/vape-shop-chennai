@@ -94,7 +94,7 @@ export default function LocationsPage() {
                 </Link>
               </li>
               <li aria-hidden="true">/</li>
-              <li className="font-semibold text-[#9a7808]">
+              <li className="font-semibold text-[#856705]">
                 Chennai Locations
               </li>
             </ol>
@@ -109,7 +109,7 @@ export default function LocationsPage() {
 
             <h1 className="mt-4 text-3xl font-extrabold tracking-tight text-[#0f2433] sm:text-4xl lg:text-5xl">
               {seoConfig.brandName} —{" "}
-              <span className="text-[#9a7808]">
+              <span className="text-[#856705]">
                 Store Locations &amp; Express Hubs
               </span>
             </h1>
@@ -117,7 +117,7 @@ export default function LocationsPage() {
             <p className="mt-3 max-w-3xl text-sm leading-relaxed text-slate-600 sm:text-base">
               <Link
                 href="/"
-                className="font-semibold text-[#9a7808] hover:underline"
+                className="font-semibold text-[#856705] hover:underline"
               >
                 {seoConfig.brandName}
               </Link>{" "}
@@ -138,7 +138,7 @@ export default function LocationsPage() {
               >
                 <div>
                   <div className="flex items-start justify-between gap-3">
-                    <h2 className="text-lg font-extrabold text-[#0f2433] group-hover:text-[#9a7808]">
+                    <h2 className="text-lg font-extrabold text-[#0f2433] group-hover:text-[#856705]">
                       {hub.name}
                     </h2>
                     <span className="shrink-0 rounded-full border border-[#d3a916]/40 bg-[#d3a916]/10 px-2.5 py-1 text-[11px] font-bold text-[#7c6106]">
@@ -146,7 +146,7 @@ export default function LocationsPage() {
                     </span>
                   </div>
 
-                  <p className="mt-1 flex items-center gap-1 text-xs font-semibold text-[#9a7808]">
+                  <p className="mt-1 flex items-center gap-1 text-xs font-semibold text-[#856705]">
                     <span aria-hidden="true">📍</span>
                     <span>{hub.corridor}</span>
                   </p>
@@ -182,7 +182,7 @@ export default function LocationsPage() {
 
           {/* Complete Chennai Coverage Directory */}
           <section className="mt-16 border-t border-slate-200 pt-12">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+            <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
               Complete Chennai Coverage Directory
             </p>
             <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
@@ -220,7 +220,7 @@ export default function LocationsPage() {
                           className="flex items-center justify-between rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-xs font-semibold text-[#0f2433] transition hover:border-[#d3a916] hover:bg-[#d3a916]/5"
                         >
                           <span>{area.name}</span>
-                          <span className="text-[#9a7808]" aria-hidden="true">
+                          <span className="text-[#856705]" aria-hidden="true">
                             →
                           </span>
                         </Link>

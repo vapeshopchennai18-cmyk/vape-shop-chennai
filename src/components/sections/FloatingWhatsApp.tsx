@@ -8,7 +8,7 @@ export function FloatingWhatsApp() {
   return (
     <DynamicWhatsAppLink
       message={message}
-      aria-label="Order on WhatsApp"
+      aria-label="WhatsApp Order — Chat with Vape Shop Chennai"
       className="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 rounded-full border border-[#0f2433]/15 bg-[#d3a916] px-4 py-3 text-xs font-extrabold text-[#0f2433] shadow-lg transition hover:bg-[#be9712]"
     >
       <WhatsAppIcon className="h-4 w-4" />

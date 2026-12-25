@@ -73,7 +73,7 @@ export function LocationProductsStrip({
     <section className="mt-14 border-t border-slate-200 pt-12">
       <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
-          <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
             Express Stock Available
           </p>
           <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
@@ -89,7 +89,7 @@ export function LocationProductsStrip({
 
         <Link
           href="/products"
-          className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#9a7808] hover:text-[#7c6106]"
+          className="inline-flex items-center gap-1.5 text-xs font-extrabold text-[#856705] hover:text-[#7c6106]"
         >
           <span>View All {CATALOG_ITEMS.length} Products →</span>
         </Link>
@@ -125,13 +125,13 @@ export function LocationProductsStrip({
               </Link>
 
               <div className="mt-3.5 flex flex-1 flex-col">
-                <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#9a7808]">
+                <p className="text-[10px] font-extrabold uppercase tracking-wider text-[#856705]">
                   {item.brand} • {item.category}
                 </p>
 
                 <Link
                   href={`/products/${item.slug}`}
-                  className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#9a7808]"
+                  className="mt-1 line-clamp-2 text-sm font-extrabold leading-snug text-[#0f2433] transition hover:text-[#856705]"
                 >
                   {item.name}
                 </Link>

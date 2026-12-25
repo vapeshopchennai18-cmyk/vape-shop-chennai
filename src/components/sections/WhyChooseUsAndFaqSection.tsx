@@ -69,7 +69,7 @@ export function WhyChooseUsAndFaqSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Why Choose Us */}
         <div className="text-center">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#9a7808]">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#856705]">
             Unmatched Quality
           </p>
           <h2 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#0f2433] sm:text-3xl">
@@ -141,7 +141,7 @@ export function WhyChooseUsAndFaqSection() {
                       <span>{item.question}</span>
                     </span>
                     <span
-                      className="text-lg font-bold text-[#9a7808]"
+                      className="text-lg font-bold text-[#856705]"
                       aria-hidden="true"
                     >
                       {isOpen ? "−" : "+"}
